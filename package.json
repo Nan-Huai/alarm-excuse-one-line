@@ -1,0 +1,1 @@
+{"description":"One funny line in the alarm clock's own voice: my therapist said screaming at someone who punches me every morning isn't healthy, so at 7:00 I set a boundary: silence.","license":"MIT","main":"main.ts","name":"alarm-excuse-one-line","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
